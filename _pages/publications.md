@@ -5,6 +5,9 @@ permalink: /publications/
 author_profile: true
 ---
 
+
+* **H\"older estimates for complex Monge--Ampère equations with $L^p$ densities on Kähler manifolds**  (with [Y. X. Hu]()) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2612.17031)
+
 * **Moser-Trudinger inequalities and the complex Monge-Amp\`ere mean field equation** (with [J. Deng](), [J. X. Wang](https://math.nankai.edu.cn/2024/0110/c5621a535156/page.htm), [X.-J. Wang](https://en.westlake.edu.cn/faculty/Xujia-Wang.html)) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2611.22876)
 
 * **Uniform estimates for complex Monge-Amp\`ere equations: Hermitian manifold** (with [Q. T. Dang](https://quangtuandang.github.io/Webpage/), [L. Zhang]()) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2610.39259)
