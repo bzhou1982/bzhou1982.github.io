@@ -30,4 +30,4 @@ This is my [CV](http://bzhou1982.github.io/files/CV_bzhou_2026-11.pdf) (November
 
 [2026 Summer School on Differential Geometry](https://bicmr.pku.edu.cn/content/show/17-3857.html)
 
-**Last updated: 2026. 11. 4**
+**Last updated: 2026. 12. 11**
