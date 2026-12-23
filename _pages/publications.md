@@ -5,6 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
+* ​**Interior regularity of $W^{2,p}$ solutions  to the complex Monge--Amp\`ere equation​​**  (with [J. X. Wang](https://math.nankai.edu.cn/2024/0110/c5621a535156/page.htm),[W. L. Wang(https://my.nankai.edu.cn/sms/wwl_en/list.htm)]) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2612.33541)​
 
 * **H\"older estimates for complex Monge--Ampère equations with $L^p$ densities on Kähler manifolds**  (with [Y. X. Hu]()) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2612.17031)
 
