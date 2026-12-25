@@ -5,22 +5,24 @@ permalink: /publications/
 author_profile: true
 ---
 
-* ​**Interior regularity of $W^{2,p}$ solutions  to the complex Monge--Amp\`ere equation​​**  (with [J. X. Wang](https://math.nankai.edu.cn/2024/0110/c5621a535156/page.htm),[W. L. Wang](https://my.nankai.edu.cn/sms/wwl_en/list.htm)) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2612.33541)​
+* **Continuity of Monge--Ampère potentials in semipositive big classes: dimension two** (with [Q. T. Dang](https://quangtuandang.github.io/Webpage/), [L. Zhang]()) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2612.40702)
+
+* ​**Interior regularity of $W^{2,p}$ solutions  to the complex Monge--Ampère equation​​**  (with [J. X. Wang](https://math.nankai.edu.cn/2024/0110/c5621a535156/page.htm),[W. L. Wang](https://my.nankai.edu.cn/sms/wwl_en/list.htm)) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2612.33541)​
 
 * **H\"older estimates for complex Monge--Ampère equations with $L^p$ densities on Kähler manifolds**  (with [Y. X. Hu]()) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2612.17031)
 
-* **Moser-Trudinger inequalities and the complex Monge-Amp\`ere mean field equation** (with [J. Deng](), [J. X. Wang](https://math.nankai.edu.cn/2024/0110/c5621a535156/page.htm), [X.-J. Wang](https://en.westlake.edu.cn/faculty/Xujia-Wang.html)) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2611.22876)
+* **Moser-Trudinger inequalities and the complex Monge-Ampère mean field equation** (with [J. Deng](), [J. X. Wang](https://math.nankai.edu.cn/2024/0110/c5621a535156/page.htm), [X.-J. Wang](https://en.westlake.edu.cn/faculty/Xujia-Wang.html)) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2611.22876)
 
-* **Uniform estimates for complex Monge-Amp\`ere equations: Hermitian manifold** (with [Q. T. Dang](https://quangtuandang.github.io/Webpage/), [L. Zhang]()) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2610.39259)
+* **Uniform estimates for complex Monge-Ampère equations: Hermitian manifold** (with [Q. T. Dang](https://quangtuandang.github.io/Webpage/), [L. Zhang]()) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2610.39259)
 
-* **Global H\"older estimates for linearized Monge--Amp\`ere equations in divergence form with applications to dual semigeostrophic equations and homogenization​**  (with [G. Q. Cui](),[C. Gu](https://sites.google.com/view/chonggu/), [N. Q. Le](https://nqle.pages.iu.edu/), [L. Wang](https://lwmath.github.io))  ​📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2610.02071)
+* **Global H\"older estimates for linearized Monge--Ampère equations in divergence form with applications to dual semigeostrophic equations and homogenization​**  (with [G. Q. Cui](),[C. Gu](https://sites.google.com/view/chonggu/), [N. Q. Le](https://nqle.pages.iu.edu/), [L. Wang](https://lwmath.github.io))  ​📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2610.02071)
 
-* **Uniqueness and stability of Monge-Amp\`ere potentials in big cohomology classes** (with [Q. T. Dang](https://quangtuandang.github.io/Webpage/), [L. Zhang]()) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2609.00810)
+* **Uniqueness and stability of Monge-Ampère potentials in big cohomology classes** (with [Q. T. Dang](https://quangtuandang.github.io/Webpage/), [L. Zhang]()) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2609.00810)
 
-* **Interior C<sup>1,&alpha;</sup> estimates for the linearized Monge-Amp\`ere equation in two dimensions​**  (with [L. Wang](https://lwmath.github.io))
+* **Interior C<sup>1,&alpha;</sup> estimates for the linearized Monge-Ampère equation in two dimensions​**  (with [L. Wang](https://lwmath.github.io))
   ​📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2608.22180)
 
-* **Uniform estimates for complex Monge-Amp\`ere equations: big cohomology classes** (with [Q. T. Dang](https://quangtuandang.github.io/Webpage/), [L. Zhang]()) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2608.19600)
+* **Uniform estimates for complex Monge-Ampère equations: big cohomology classes** (with [Q. T. Dang](https://quangtuandang.github.io/Webpage/), [L. Zhang]()) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2608.19600)
 
 * **Uniform estimates and Brezis-Merle type inequalities for the $k$-Hessian equation** (with [J. Deng](), [H. B. Wang]()) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2603.25511)
 
