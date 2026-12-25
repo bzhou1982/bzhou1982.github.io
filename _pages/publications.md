@@ -7,11 +7,11 @@ author_profile: true
 
 * **Continuity of Monge--Ampère potentials in semipositive big classes: dimension two** (with [Q. T. Dang](https://quangtuandang.github.io/Webpage/), [L. Zhang]()) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2612.40702)
 
-* ​**Interior regularity of $W^{2,p}$ solutions  to the complex Monge--Ampère equation​​**  (with [J. X. Wang](https://math.nankai.edu.cn/2024/0110/c5621a535156/page.htm),[W. L. Wang](https://my.nankai.edu.cn/sms/wwl_en/list.htm)) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2612.33541)​
+* ​**Interior regularity of $W^{2,p}$ solutions  to the complex Monge--Ampère equation​​**  (with [J. X. Wang](https://math.nankai.edu.cn/2024/0110/c5621a535156/page.htm),[W. L. Wang](https://my.nankai.edu.cn/sms/wwl_en/list.htm)) 📖 Preprint (2026) 📜 |🔗[arXiv](https://arxiv.org/abs/2612.33541)​
 
 * **H\"older estimates for complex Monge--Ampère equations with $L^p$ densities on Kähler manifolds**  (with [Y. X. Hu]()) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2612.17031)
 
-* **Moser-Trudinger inequalities and the complex Monge-Ampère mean field equation** (with [J. Deng](), [J. X. Wang](https://math.nankai.edu.cn/2024/0110/c5621a535156/page.htm), [X.-J. Wang](https://en.westlake.edu.cn/faculty/Xujia-Wang.html)) 📖 Preprint (2026) |🔗[arXiv](https://arxiv.org/abs/2611.22876)
+* **Moser-Trudinger inequalities and the complex Monge-Ampère mean field equation** (with [J. Deng](), [J. X. Wang](https://math.nankai.edu.cn/2024/0110/c5621a535156/page.htm), [X.-J. Wang](https://en.westlake.edu.cn/faculty/Xujia-Wang.html)) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2611.22876)
 
 * **Uniform estimates for complex Monge-Ampère equations: Hermitian manifold** (with [Q. T. Dang](https://quangtuandang.github.io/Webpage/), [L. Zhang]()) 📖 Preprint (2026)  📜 |🔗[arXiv](https://arxiv.org/abs/2610.39259)
 
